@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="c7-compra de 150"/>
+        <attribute name="authors" value="I1HSA"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 11:33:25 "/>
+        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODMzOzIwMjYtMDQtMTM7IjEwOjE1OjUzICI7MjQwNw=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODMzOzIwMjYtMDQtMTM7IjExOjMzOjI1ICI7MzsyNTE3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero" type="Integer" array="False" size=""/>
+            <output expression="&quot;Qual seu numero?&quot;" newline="True"/>
+            <input variable="numero"/>
+            <if expression="numero%2==0">
+                <then>
+                    <output expression="&quot;seu numero &#233; par&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;seu numero &#233; impar&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
