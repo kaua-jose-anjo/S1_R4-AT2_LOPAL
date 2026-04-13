@@ -1,15 +1,14 @@
-let Altura
+let senha1
+let senha2
 
-Altura=Number(prompt("Qual a sua altura em Metros?"))
-if(isNaN(Altura))
-    print("Isso não é um numero")
-else{
-    if(Altura>=1.4){
+senha1=prompt("Qual a sua senha?")
+senha2=prompt("Confirme sua senha")
+
+    if(senha1==senha2){
         
-        alert(`pode entrar no brinquedo`)
+        alert(`Acesso permitido`)
     }
     else{
         
-        alert(`Não pode entrar`)
+        alert(`Senha incompativel`)
     }
-}
