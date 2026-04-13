@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="c7-compra de 150"/>
+        <attribute name="authors" value="I1HSA"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-13 12:52:53 "/>
+        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODMzOzIwMjYtMDQtMTM7IjEwOjE1OjUzICI7MjQwNw=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODMzOzIwMjYtMDQtMTM7IjEyOjUyOjUzICI7NDsyNTIx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero, descondo, dinheiro" type="Integer" array="False" size=""/>
+            <output expression="&quot;Qual o valor da compra?&quot;" newline="True"/>
+            <input variable="numero"/>
+            <if expression="numero&gt;=150">
+                <then>
+                    <assign variable="descondo" expression="numero-(numero*0.02)"/>
+                    <output expression="&quot;Sua compra deu &quot;&amp;numero&amp;&quot; mas com o desconta fica &quot;&amp;descondo" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="dinheiro" expression="numero*0.02"/>
+                    <output expression="&quot;sua compra deu &quot;&amp;numero&amp;&quot; tendo &quot;&amp;dinheiro&amp;&quot; de cashback&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
