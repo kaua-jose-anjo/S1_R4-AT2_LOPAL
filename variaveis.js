@@ -1,16 +1,15 @@
-let compra 
-let desconto
-let dinheiro
-compra=Number(prompt("Qual o valor da sua compra"))
-if(isNaN(compra))
+let Altura
+
+Altura=Number(prompt("Qual a sua altura em Metros?"))
+if(isNaN(Altura))
     print("Isso não é um numero")
 else{
-    if(compra>=150){
-        desconto=compra-(compra*0.02)
-        alert(`sua compra deu ${compra} com o desconto da ${desconto}`)
+    if(Altura>=1.4){
+        
+        alert(`pode entrar no brinquedo`)
     }
     else{
-        dinheiro=compra*0.02
-        alert(`Sua compra deu ${compra} recebendo ${dinheiro} de cashback`)
+        
+        alert(`Não pode entrar`)
     }
 }

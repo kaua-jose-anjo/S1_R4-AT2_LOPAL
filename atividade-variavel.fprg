@@ -4,24 +4,22 @@
         <attribute name="name" value="c7-compra de 150"/>
         <attribute name="authors" value="I1HSA"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-04-13 12:52:53 "/>
+        <attribute name="saved" value="2026-04-13 12:58:00 "/>
         <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODMzOzIwMjYtMDQtMTM7IjEwOjE1OjUzICI7MjQwNw=="/>
-        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODMzOzIwMjYtMDQtMTM7IjEyOjUyOjUzICI7NDsyNTIx"/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODMzOzIwMjYtMDQtMTM7IjEyOjU4OjAwICI7NTsyNTIw"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
-            <declare name="numero, descondo, dinheiro" type="Integer" array="False" size=""/>
+            <declare name="Altura" type="Real" array="False" size=""/>
             <output expression="&quot;Qual o valor da compra?&quot;" newline="True"/>
-            <input variable="numero"/>
-            <if expression="numero&gt;=150">
+            <input variable="Altura"/>
+            <if expression="Altura&gt;=1.40">
                 <then>
-                    <assign variable="descondo" expression="numero-(numero*0.02)"/>
-                    <output expression="&quot;Sua compra deu &quot;&amp;numero&amp;&quot; mas com o desconta fica &quot;&amp;descondo" newline="True"/>
+                    <output expression="&quot;Voc&#234; pode entra no brinquedo&quot;" newline="True"/>
                 </then>
                 <else>
-                    <assign variable="dinheiro" expression="numero*0.02"/>
-                    <output expression="&quot;sua compra deu &quot;&amp;numero&amp;&quot; tendo &quot;&amp;dinheiro&amp;&quot; de cashback&quot;" newline="True"/>
+                    <output expression="&quot;Voc&#234; n&#227;o pode entrar&quot;" newline="True"/>
                 </else>
             </if>
         </body>
